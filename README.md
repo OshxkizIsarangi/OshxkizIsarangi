@@ -15,8 +15,6 @@ I'm a Computer Engineering and Digital Technology (CEDT) student at **Chulalongk
 ## Projects
 
 - 🫀 [ECG Arrhythmia Classification](https://github.com/Nonbangkok/ECG-Arrhythmia-Classification): team project (3 members) for NSC 2025. Built a hybrid CNN–LSTM model to classify cardiac arrhythmias from ECG signals, and handled class imbalance with undersampling and oversampling. Awarded 10,000 THB in project funding after the proposal presentation round.
-- ✍️ [cp-problem-setter](https://github.com/OshxkizIsarangi/cp-problem-setter): competitive programming practice problems, solutions and Thai editorials from POSN Informatics Olympiad Camps.
-- 🤖 [Hand Tracking & LED Control](https://github.com/your-link-here): small AI and hardware project using MediaPipe, OpenCV, Python and ESP32 to change LED colors based on the number of fingers detected.
 
 ## Skills
 
