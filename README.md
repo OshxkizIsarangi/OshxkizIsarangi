@@ -56,4 +56,4 @@ I'm a Computer Engineering and Digital Technology (CEDT) student at **Chulalongk
 
 ### Contact
 
-📧 [Email](mailto:ronnakornoshi@gmail.com) · [Instagram](https://www.instagram.com/oshxkiz/)
+📧 [Email](mailto:ronnakornoshi@gmail.com) (`ronnakornoshi@gmail.com`) · [Instagram](https://www.instagram.com/oshxkiz/)
